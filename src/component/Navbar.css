@@ -1,0 +1,49 @@
+nav {
+  background-color: #f9fafb;
+  padding: 12px 26px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 3px;
+  align-items: center;
+  width: 100%;
+  border-radius: 0;
+  font-family: "Poppins";
+  box-sizing: border-box;
+  border-radius: 12px;
+  font-family: "Poppins";
+}
+
+nav a {
+  color: #1b2838;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+  margin-right: 29px;
+}
+nav a:hover {
+  color: #38bdf8;
+}
+
+nav a.active {
+  border-bottom: 2px solid #38bdf8;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
+
+.judul {
+  color: #1b2838;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+  display: flex;
+  margin-right: auto;
+  justify-content: flex-start;
+}

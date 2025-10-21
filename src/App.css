@@ -1,0 +1,11 @@
+body {
+  font-family: "Poppins";
+}
+.app {
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.content {
+  padding: 20px;
+}
